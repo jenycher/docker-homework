@@ -7,7 +7,7 @@
 - Анализ логов (2 запуска, 14 отправленных запросов)
 - Удаление контейнера и образа
 
-### [Задание 2 - Environment Variables](DZ2%20Evnironment%20Variable.md)
+### [Задание 2 - Environment Variables](DZ2%20Environment%20Variable.md)
 
 - Загрузка образа `node:15.14`
 - Запуск контейнера `mynode` с переменными `NAME=Evgenia`, `SURNAME=Ant`
